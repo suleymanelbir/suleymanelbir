@@ -29,6 +29,16 @@ Kurumsal ürünlerin ayrıntılı tanıtımı: [veilo-ecosystem](https://github.
 | Ürün | Ne yapar | Bağlantı |
 |---|---|---|
 | **KentNabzı** · *prototip: Konya merkez* | Açık uydu verisinden (Sentinel-2) kentsel büyüme izleme: yıllık yapılaşma haritası, ruhsat/yerinde inceleme için aday listesi ve mahalle büyüme sıralaması. Belediye, OSB ve altyapı kurumları için | [kentnabzi.elbirbot.web.tr](https://kentnabzi.elbirbot.web.tr/) |
+| **Cepte belediye uygulamaları** · *çalışan prototip* | Belediyenin vatandaşa dönük işlerini tek uygulamada toplayan ortak altyapı; her şehirde o şehrin verisiyle açılır. Otobüs saati ve aktarmalı yol tarifi, su kesintisi bildirimi, askı ilanı takibi (ada/parsel), nöbetçi eczane, toplanma alanları, internetsiz çalışan afet modu, "Yapıldı mı?" (yatırımın uydu görüntüsündeki izi). Malatya Büyükşehir, Battalgazi, Yeşilyurt, Gerze ve Boyabat için hazırlandı (Android, Flutter). Belediyelerin resmî uygulaması değildir; canlı demo istek üzerine | [tanıtım](https://kentnabzi.veilo.tr/mobil-uygulamalar/#sehir) |
+| **Bugün İyiyim · Güvendeyim** (Cepte modülü) | Yalnız yaşayan büyükler için: sabah tek düğmeyle "iyiyim" haberi yakınlara gider; seçilen saate kadar gelmezse yakınlar uyarılır, zor anda tek düğmeyle SMS ve bildirim. 112'nin yerini tutmaz | [tanıtım](https://kentnabzi.veilo.tr/mobil-uygulamalar/#sehir) |
+
+Bütün mobil uygulamaların ekranlı tanıtımı: [kentnabzi.veilo.tr/mobil-uygulamalar](https://kentnabzi.veilo.tr/mobil-uygulamalar/)
+
+### 🚗 Günlük hayat (ücretsiz)
+
+| Ürün | Ne yapar | Bağlantı |
+|---|---|---|
+| **Arabam Nerede** · *Google Play kapalı testte* | Park yerini tek dokunuşla kaydeder; dönüşte yürüyüş rotası ve kapalı otoparkta internetsiz pusulayla araca götürür. Muayene, sigorta, bakım hatırlatmaları; yakıt tüketimi grafiği ve yıllık maliyet; satışta maskeli şasi numaralı bakım geçmişi PDF'i. Hesapsız, reklamsız, veriler telefonda (Android, Flutter) | [tanıtım](https://kentnabzi.veilo.tr/mobil-uygulamalar/#arabam) · [gizlilik](https://suleymanelbir.github.io/projeler/arabamnerede-gizlilik.html) |
 
 ### 🎓 Eğitim (ücretsiz)
 
@@ -85,6 +95,10 @@ lives in private repositories, so each product links to its live page above.
 
 **City & public sector**
 - **KentNabzı** (prototype, Konya city centre): urban growth monitoring from open satellite data (Sentinel-2): yearly built-up maps, inspection candidate lists and neighbourhood growth rankings for municipalities and utilities. [kentnabzi.elbirbot.web.tr](https://kentnabzi.elbirbot.web.tr/)
+- **Cepte municipal apps** (working prototype): one shared city-app core, opened with each city's own data: bus times and transit directions, water-outage alerts, zoning notice tracking by parcel, on-duty pharmacies, assembly areas and an offline disaster mode. Prepared for Malatya, Battalgazi, Yeşilyurt, Gerze and Boyabat; not official municipal apps. Includes **"I'm OK today"**, a one-tap daily check-in for older people living alone. [Overview](https://kentnabzi.veilo.tr/mobil-uygulamalar/#sehir)
+
+**Everyday life (free)**
+- **Arabam Nerede** ("Where's my car", Google Play closed testing): saves your parking spot and guides you back with walking routes and an offline compass; inspection/insurance/service reminders, fuel consumption chart, yearly cost, and a shareable service-history PDF for selling the car. No account, no ads, data stays on the phone. [Overview](https://kentnabzi.veilo.tr/mobil-uygulamalar/#arabam)
 
 **Education (free)**
 - **Mümin Kur'an** and **Tecvid Okulu**: Quran reading/memorization and Tajweed learning apps on Google Play
