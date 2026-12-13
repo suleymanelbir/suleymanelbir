@@ -68,6 +68,25 @@ Bu bölüm yatırım tavsiyesi değildir.
 
 Altyapı: Python · systemd · Docker · PostgreSQL · Grafana · Telegram bildirimleri
 
+<!-- projeler:start -->
+## 📚 Proje tanıtımları
+
+Kodları gizli depolarda duran projelerin ayrıntılı tanıtım sayfaları:
+
+| Proje | Konu |
+|---|---|
+| [Arabam Nerede](projeler/arabam-nerede/README.md) | Park yeri, araç dosyası ve masraf takibi (Android) |
+| [KentNabzı](projeler/kent-nabzi/README.md) | Uydu verisiyle kent izleme ve belediye uygulamaları |
+| [Veilo](projeler/veilo/README.md) | Self-hosted, uçtan uca şifreli kurumsal mesajlaşma |
+| [Veilo MFA Gateway](projeler/veilo-gateway/README.md) | Kurum içi MFA sunucusu (donanım bağlı OTP doğrulama) |
+| [Veilo Authenticator](projeler/veilo-authenticator/README.md) | Çevrimdışı, donanım destekli Android 2FA |
+| [RADAR](projeler/radar/README.md) | Saldırı tespiti, korelasyon ve otomatik tepki (SOAR) |
+| [Repo Analyzer](projeler/repo-analyzer/README.md) | GitHub depolarını güvenlik açısından tarayan araç |
+| [İhale](projeler/ihale/README.md) | Kamu ihalelerini toplayan ve analiz eden sistem |
+| [Git Macerası](projeler/git-macerasi/README.md) | Git'i terminalde öğreten Türkçe web oyunu |
+| [Tecvid Okulu](projeler/tecvid-okulu/README.md) | Tecvid öğrenme, dinleme ve sınav uygulaması |
+<!-- projeler:end -->
+
 ## 🛠️ Çalıştığım teknolojiler
 
 Linux · Docker · PostgreSQL / SQL · n8n · Tailscale · GitHub Actions · Android · Python
