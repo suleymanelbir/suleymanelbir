@@ -40,6 +40,12 @@ Bütün mobil uygulamaların ekranlı tanıtımı: [kentnabzi.veilo.tr/mobil-uyg
 |---|---|---|
 | **Arabam Nerede** · *Google Play kapalı testte* | Park yerini tek dokunuşla kaydeder; dönüşte yürüyüş rotası ve kapalı otoparkta internetsiz pusulayla araca götürür. Muayene, sigorta, bakım hatırlatmaları; yakıt tüketimi grafiği ve yıllık maliyet; satışta maskeli şasi numaralı bakım geçmişi PDF'i. Hesapsız, reklamsız, veriler telefonda (Android, Flutter) | [tanıtım](https://kentnabzi.veilo.tr/mobil-uygulamalar/#arabam) · [gizlilik](https://suleymanelbir.github.io/projeler/arabamnerede-gizlilik.html) |
 
+### 💻 Bilgisayar araçları (ücretsiz, açık kaynak)
+
+| Ürün | Ne yapar | Bağlantı |
+|---|---|---|
+| **ekran** | Windows için hafif ekran kaydedici: tek kısayolla kaydet, kırp, GIF yap, gizli alanları bulanıklaştır; videoyu kendi sunucuna (n8n, MinIO/S3, SFTP) otomatik gönder. Komut satırıyla betiklenebilir, MIT lisanslı | [İndir](https://github.com/suleymanelbir/ekran/releases/latest) · [depo](https://github.com/suleymanelbir/ekran) |
+
 ### 🎓 Eğitim (ücretsiz)
 
 | Ürün | Ne yapar | Bağlantı |
@@ -118,6 +124,9 @@ lives in private repositories, so each product links to its live page above.
 
 **Everyday life (free)**
 - **Arabam Nerede** ("Where's my car", Google Play closed testing): saves your parking spot and guides you back with walking routes and an offline compass; inspection/insurance/service reminders, fuel consumption chart, yearly cost, and a shareable service-history PDF for selling the car. No account, no ads, data stays on the phone. [Overview](https://kentnabzi.veilo.tr/mobil-uygulamalar/#arabam)
+
+**Desktop tools (free, open source)**
+- **ekran**: lightweight Windows screen recorder: one hotkey to record, then trim, make a GIF, blur secrets and upload to your own server (n8n, MinIO/S3, SFTP). Scriptable CLI, MIT licensed. [Repository](https://github.com/suleymanelbir/ekran)
 
 **Education (free)**
 - **Mümin Kur'an** and **Tecvid Okulu**: Quran reading/memorization and Tajweed learning apps on Google Play
